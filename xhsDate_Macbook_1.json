@@ -1,0 +1,245 @@
+[
+  {
+    "note_info": {
+      "id": "6a6842b300000000040380c7",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-07-28 13:48:35",
+      "content": "学视传买哪个啊预算只有8k",
+      "ip_location": "浙江"
+    },
+    "user_info": {
+      "nickname": "absjsjjsjak",
+      "user_id": "64082c24000000000f0132b9",
+      "ip_location": "浙江"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "6a686f73000000002a02407b",
+      "replies": [
+        {
+          "nickname": "燕尾鱼",
+          "user_id": "61a0c08d0000000010009250",
+          "like_count": "0",
+          "content": "你这个专业和预算不建议MAC 考虑一下游戏本吧"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "69c4e9000000000014032c2f",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-03-26 16:06:24",
+      "content": "教学，除了word，ppt外还需要腾讯会议共享屏幕，每日带电脑通勤1小时，谢谢",
+      "ip_location": "上海"
+    },
+    "user_info": {
+      "nickname": "经典原味黑芝麻胡先生",
+      "user_id": "5a41c4b4db2e605a775175a3",
+      "ip_location": "上海"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "69ce9765000000000f025db6",
+      "replies": [
+        {
+          "nickname": "菜菜电子岛",
+          "user_id": "646a2df0000000002a009a00",
+          "like_count": "10",
+          "content": "neo和Air都合适，看你预算了，宝"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "69c121fe0000000014031573",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-03-23 19:20:30",
+      "content": "程序员怎么选",
+      "ip_location": "广东"
+    },
+    "user_info": {
+      "nickname": "Abbott",
+      "user_id": "6167bc7e000000001f034c0b",
+      "ip_location": "广东"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "69c35563000000000d012a89",
+      "replies": [
+        {
+          "nickname": "小红薯65E4A747",
+          "user_id": "65e3c594000000000500ad78",
+          "like_count": "2",
+          "content": "pro"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "6a31ffad000000002701df4d",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-06-17 10:00:13",
+      "content": "用GPT/codex，剪辑轻度不算太重 买neo行么",
+      "ip_location": "天津"
+    },
+    "user_info": {
+      "nickname": "小柏的AI好物箱",
+      "user_id": "66ef18e4000000001e00429a",
+      "ip_location": "天津"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "6a48df82000000002a02f073",
+      "replies": [
+        {
+          "nickname": "环绕星寂（蓝山回归）",
+          "user_id": "69003be700000000370072b5",
+          "like_count": "0",
+          "content": "同问"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "69c4a00d000000001500f302",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-03-26 10:55:10",
+      "content": "请问剪辑呢",
+      "ip_location": "湖南"
+    },
+    "user_info": {
+      "nickname": "网蓝🤨",
+      "user_id": "5f2fc0cc000000000100a7b8",
+      "ip_location": "湖南"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "69ce97200000000003011482",
+      "replies": [
+        {
+          "nickname": "菜菜电子岛",
+          "user_id": "646a2df0000000002a009a00",
+          "like_count": "0",
+          "content": "建议Pro喔"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "69cdef51000000000f02c10b",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-04-02 12:23:46",
+      "content": "办公软件几百兆的同时运行！特别是表格都是200M以上七八个一块开！选哪款",
+      "ip_location": "江苏"
+    },
+    "user_info": {
+      "nickname": "小红薯ADC05D9C",
+      "user_id": "583508f182ec39073f01600a",
+      "ip_location": "江苏"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "69ce96ba000000000f01d78a",
+      "replies": [
+        {
+          "nickname": "菜菜电子岛",
+          "user_id": "646a2df0000000002a009a00",
+          "like_count": "2",
+          "content": "Air可以的"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "6a03efa2000000002300fe4c",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-05-13 11:27:30",
+      "content": "楼主！大一新生准备入学买电脑，学的设计专业，不知道是该选MacBook还是Windows本😵 设计软件在Mac上兼容性怎么样呀？",
+      "ip_location": "上海"
+    },
+    "user_info": {
+      "nickname": "子夜",
+      "user_id": "5be15f9a1d74d9000127fc4c",
+      "ip_location": "上海"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "6a0d0aba000000002701f192",
+      "replies": [
+        {
+          "nickname": "Ashore",
+          "user_id": "62ee2a250000000019022429",
+          "like_count": "1",
+          "content": "win，mac有的软件用不了"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "6a5dce040000000015001344",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-07-20 15:28:05",
+      "content": "13寸air M5芯片➕32GB➕1T和14寸pro M5芯片➕32GB➕1T这两款，如果只是看课看文献写论文看剧偶尔玩小游戏这类需求，这两款哪一个更好呢",
+      "ip_location": "辽宁"
+    },
+    "user_info": {
+      "nickname": "momo",
+      "user_id": "5f40d465000000000100989e",
+      "ip_location": "辽宁"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "6a5feb940000000015017313",
+      "replies": [
+        {
+          "nickname": "Zii➕",
+          "user_id": "6265f6340000000010006b14",
+          "like_count": "2",
+          "content": "老天 你的需求买个小米平板都够了[笑哭R] 你给的这俩都没有任何必要 但是不差钱你直接大的尺寸看电影舒服[doge]"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "6a1be5c5000000002902fce7",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-05-31 15:39:49",
+      "content": "广告设计类专业用什么电脑好",
+      "ip_location": "广东"
+    },
+    "user_info": {
+      "nickname": "闹钟响了",
+      "user_id": "5e6cb1fa0000000001002902",
+      "ip_location": "广东"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "6a30ec6a000000002b027f5f",
+      "replies": [
+        {
+          "nickname": "海底蛙人",
+          "user_id": "610fc919000000002002c521",
+          "like_count": "0",
+          "content": "Windows"
+        }
+      ]
+    }
+  },
+  {
+    "note_info": {
+      "id": "6a5bbcd8000000000500866f",
+      "note_id": "69bd654d000000001f007c97",
+      "create_time": "2026-07-19 01:50:16",
+      "content": "采购岗，金蝶，网站，excel各种哪个合适",
+      "ip_location": "湖北"
+    },
+    "user_info": {
+      "nickname": "梨落",
+      "user_id": "5b8039ba7484ed000132db67",
+      "ip_location": "湖北"
+    },
+    "sub_comments": {
+      "sub_comment_cursor": "",
+      "replies": []
+    }
+  }
+]
